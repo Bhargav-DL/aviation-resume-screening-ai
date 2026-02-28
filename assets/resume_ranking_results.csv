@@ -1,0 +1,12 @@
+Candidate,Score,Skills,Explanation
+11137306.pdf,0.624,"['avionics', 'navigation', 'aircraft', 'boeing', 'airbus', 'maintenance', 'corrosion', 'logistics', 'faa']","Good match. Matches skills: faa, aircraft, avionics, navigation"
+10189110.pdf,0.472,"['aircraft', 'boeing', 'airbus', 'maintenance', 'aog', 'logistics']",Moderate match. Matches skills: aircraft
+11752500.pdf,0.463,"['avionics', 'radar', 'navigation', 'aircraft', 'maintenance', 'corrosion']","Moderate match. Matches skills: radar, aircraft, avionics, navigation"
+10395944.pdf,0.398,"['aircraft', 'boeing', 'pilot']",Low match. Matches skills: aircraft
+11804712.pdf,0.392,"['avionics', 'aircraft', 'maintenance', 'logistics']","Low match. Matches skills: aircraft, avionics"
+10176815.pdf,0.382,"['avionics', 'radar', 'navigation', 'aircraft', 'maintenance', 'corrosion', 'pilot', 'faa', 'communication systems']","Low match. Matches skills: aircraft, navigation, communication systems, faa, avionics, radar"
+11169163.pdf,0.366,"['aircraft', 'maintenance', 'logistics']",Low match. Matches skills: aircraft
+10945968.pdf,0.278,['maintenance'],Low match. Matches skills: 
+11333001.pdf,0.251,"['aircraft', 'maintenance', 'painting']",Low match. Matches skills: aircraft
+11614114.pdf,0.225,['logistics'],Low match. Matches skills: 
+10567764.pdf,0.109,"['aircraft', 'boeing', 'airbus', 'maintenance', 'corrosion', 'painting']",Low match. Matches skills: aircraft
