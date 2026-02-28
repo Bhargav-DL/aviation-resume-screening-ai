@@ -1,0 +1,5 @@
+gradio
+pandas
+sentence-transformers
+PyPDF2
+torch
